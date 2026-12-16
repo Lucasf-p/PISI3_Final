@@ -5,3 +5,5 @@ seaborn
 xlrd
 jupyter
 scikit-learn
+shap
+fairlearn
